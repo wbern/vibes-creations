@@ -4,12 +4,12 @@ Publicerad samling av elevarbeten från Airenes workshop **Vibe Coding:
 Bygg & Lär** — statiska webbsidor som barn (9–13 år) byggt tillsammans
 med en AI-assistent under ett klassrumstillfälle.
 
-Galleriet visas på **<https://public.vibes.bernting.se>**.
+Galleriet visas på **<https://public.vibe.enmansbyra.se>**.
 
 > A public gallery of student creations from Airene's *Vibe Coding:
 > Bygg & Lär* workshop — static websites built by kids (ages 9–13)
 > together with an AI assistant during a classroom session.
-> Hosted at <https://public.vibes.bernting.se>.
+> Hosted at <https://public.vibe.enmansbyra.se>.
 
 ## Hur den här samlingen fungerar / How this works
 
